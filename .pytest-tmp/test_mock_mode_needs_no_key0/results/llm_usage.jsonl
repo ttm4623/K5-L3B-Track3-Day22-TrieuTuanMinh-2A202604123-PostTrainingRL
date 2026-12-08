@@ -1,0 +1,2 @@
+{"call_id": "d2f6f9ed574c461fae9064067804b368", "mode": "mock", "model": "google/gemini-2.5-flash-lite", "prompt_tokens": 0, "completion_tokens": 0, "cost_usd": "0.000000000", "cache_hit": false, "ts": "2026-12-08T10:09:17.302801Z"}
+{"call_id": "141c2623b7d6446eab92b14bbe0f8709", "mode": "mock", "model": "google/gemini-2.5-flash-lite", "prompt_tokens": 0, "completion_tokens": 0, "cost_usd": "0.000000000", "cache_hit": false, "ts": "2026-12-08T10:09:17.305231Z"}
